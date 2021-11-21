@@ -1,11 +1,11 @@
-<ol start="4" dir="auto">
+<ol start="1" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-write-a-pictorial-diagram-of-angular-architecture" class="anchor" aria-hidden="true" href="#write-a-pictorial-diagram-of-angular-architecture"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Write a pictorial diagram of Angular architecture?</h3>
 The main building blocks of an Angular application is shown in the below diagram
 <a target="_blank" rel="noopener noreferrer" href="/sudheerj/angular-interview-questions/blob/master/images/architecture.png"><img src="/sudheerj/angular-interview-questions/raw/master/images/architecture.png" alt="ScreenShot" style="max-width: 100%;"></a></li>
 </ol>
 
-<ol start="5" dir="auto">
+<ol start="2 dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-the-key-components-of-angular" class="anchor" aria-hidden="true" href="#what-are-the-key-components-of-angular"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are the key components of Angular?</h3>
 Angular has the below key components,
@@ -18,7 +18,7 @@ Angular has the below key components,
 </ol>
 </li>
 </ol>
-<ol start="6" dir="auto">
+<ol start="3" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-directives" class="anchor" aria-hidden="true" href="#what-are-directives"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are directives?</h3>
 <p dir="auto">Directives add behaviour to an existing DOM element or an existing component instance.</p>
@@ -61,7 +61,7 @@ export class HighlightDirective {
   </div></div>
 </li>
 </ol>
-<ol start="7" dir="auto">
+<ol start="4" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-components" class="anchor" aria-hidden="true" href="#what-are-components"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are components?</h3>
 Components are the most basic UI building block of an Angular app which formed a tree of Angular components. These components are subset of directives. Unlike directives, components always have a template and only one component can be instantiated per an element in a template.
@@ -103,7 +103,7 @@ export class AppComponent {
   </div></div>
 </li>
 </ol>
-<ol start="8" dir="auto">
+<ol start="5" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-the-differences-between-component-and-directive" class="anchor" aria-hidden="true" href="#what-are-the-differences-between-component-and-directive"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are the differences between Component and Directive?</h3>
 <p dir="auto">In a short note, A component(@component) is a directive-with-a-template.</p>
@@ -140,7 +140,7 @@ export class AppComponent {
 </table>
 </li>
 </ol>
-<ol start="11" dir="auto">
+<ol start="6" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-lifecycle-hooks-available" class="anchor" aria-hidden="true" href="#what-are-lifecycle-hooks-available"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are lifecycle hooks available?</h3>
 <p dir="auto">Angular application goes through an entire set of processes or has a lifecycle right from its initiation to the end of the application.
@@ -159,7 +159,7 @@ The representation of lifecycle in pictorial representation as follows,</p>
 </ol>
 </li>
 </ol>
-<ol start="12" dir="auto">
+<ol start="7" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-a-data-binding" class="anchor" aria-hidden="true" href="#what-is-a-data-binding"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is a data binding?</h3>
 Data binding is a core concept in Angular and allows to define communication between a component and the DOM, making it very easy to define interactive applications without worrying about pushing and pulling data. There are four forms of data binding(divided as 3 categories) which differ in the way the data is flowing.
@@ -226,7 +226,7 @@ Data binding is a core concept in Angular and allows to define communication bet
 </ol>
 </li>
 </ol>
-<ol start="19" dir="auto">
+<ol start="8" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-the-purpose-of-async-pipe" class="anchor" aria-hidden="true" href="#what-is-the-purpose-of-async-pipe"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is the purpose of async pipe?</h3>
 <p dir="auto">The AsyncPipe subscribes to an observable or promise and returns the latest value it has emitted. When a new value is emitted, the pipe marks the component to be checked for changes.</p>
@@ -262,7 +262,7 @@ export class AsyncObservablePipeComponent {
   </div></div>
 </li>
 </ol>
-<ol start="30" dir="auto">
+<ol start="9" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-how-do-you-chain-pipes" class="anchor" aria-hidden="true" href="#how-do-you-chain-pipes"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>How do you chain pipes?</h3>
 <p dir="auto">You can chain pipes together in potentially useful combinations as per the needs. Let's take a birthday property which uses date pipe(along with parameter) and uppercase pipes as below</p>
@@ -296,7 +296,7 @@ export class AsyncObservablePipeComponent {
   </div></div>
 </li>
 </ol>
-<ol start="36" dir="auto">
+<ol start="10" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-httpclient-and-its-benefits" class="anchor" aria-hidden="true" href="#what-is-httpclient-and-its-benefits"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is HttpClient and its benefits?</h3>
 <p dir="auto">Most of the Front-end applications communicate with backend services over HTTP protocol using either XMLHttpRequest interface or the fetch() API. Angular provides a simplified client HTTP API known as <strong>HttpClient</strong> which is based on top of XMLHttpRequest interface. This client is avaialble from <code>@angular/common/http</code> package.
@@ -322,7 +322,7 @@ You can import in your root module as below,</p>
 </ol>
 </li>
 </ol>
-<ol start="42" dir="auto">
+<ol start="11" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-an-observable" class="anchor" aria-hidden="true" href="#what-is-an-observable"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is an observable?</h3>
 <p dir="auto">An Observable is a unique Object similar to a Promise that can help manage async code. Observables are not part of the JavaScript language so we need to rely on a popular Observable library called RxJS.
@@ -353,7 +353,7 @@ const observable = new Observable(observer => {
   </div></div>
 </li>
 </ol>
-<ol start="43" dir="auto">
+<ol start="12" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-an-observer" class="anchor" aria-hidden="true" href="#what-is-an-observer"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is an observer?</h3>
 <p dir="auto">Observer is an interface for a consumer of push-based notifications delivered by an Observable. It has below structure,</p>
@@ -393,7 +393,7 @@ const observable = new Observable(observer => {
 <p dir="auto"><strong>Note:</strong> If you don't supply a handler for a notification type, the observer ignores notifications of that type.</p>
 </li>
 </ol>
-<ol start="45" dir="auto">
+<ol start="13" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-multicasting" class="anchor" aria-hidden="true" href="#what-is-multicasting"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is multicasting?</h3>
 <p dir="auto">Multi-casting is the practice of broadcasting to a list of multiple subscribers in a single execution.</p>
@@ -435,7 +435,7 @@ multicasted.subscribe({
   </div></div>
 </li>
 </ol>
-<ol start="66" dir="auto">
+<ol start="14" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-is-router-outlet" class="anchor" aria-hidden="true" href="#what-is-router-outlet"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What is router outlet?</h3>
 <p dir="auto">The RouterOutlet is a directive from the router library and it  acts as a placeholder that marks the spot in the template where the router should display the components for that outlet. Router outlet is used like a component,</p>
@@ -454,7 +454,7 @@ multicasted.subscribe({
   </div></div>
 </li>
 </ol>
-<ol start="76" dir="auto">
+<ol start="15" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-different-types-of-compilation-in-angular" class="anchor" aria-hidden="true" href="#what-are-different-types-of-compilation-in-angular"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are different types of compilation in Angular?</h3>
 Angular offers two ways to compile your application,
@@ -464,7 +464,7 @@ Angular offers two ways to compile your application,
 </ol>
 </li>
 </ol>
-<ol start="80" dir="auto">
+<ol start="16" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-the-advantages-with-aot" class="anchor" aria-hidden="true" href="#what-are-the-advantages-with-aot"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are the advantages with AOT?</h3>
 <p dir="auto">Below are the list of AOT benefits,</p>
@@ -477,6 +477,7 @@ Angular offers two ways to compile your application,
 </ol>
 </li>
 </ol>
+<ol start="17" dir="auto">
 <li>
 <h3 dir="auto"><a id="user-content-what-are-http-interceptors" class="anchor" aria-hidden="true" href="#what-are-http-interceptors"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>What are Http Interceptors?</h3>
 <p dir="auto">Http Interceptors are part of @angular/common/http, which inspect and transform HTTP requests from your application to the server and vice-versa on HTTP responses. These interceptors can perform a variety of implicit tasks, from authentication to logging.</p>
@@ -556,3 +557,4 @@ export class AppModule {}
   </div></div>
 <p dir="auto"><strong><a href="#table-of-contents"><g-emoji class="g-emoji" alias="arrow_up" fallback-src="https://github.githubassets.com/images/icons/emoji/unicode/2b06.png">⬆</g-emoji> Back to Top</a></strong></p>
 </li>
+</ol>
